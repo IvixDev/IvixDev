@@ -1,8 +1,8 @@
 ## Hi, I'm Iván Ciudad Espinar
 
-Software Developer and Telematics Engineer. I build software for the web, from the interface down to the infrastructure that serves it, with performance, SEO and accessibility as priorities.
+I build software with AI agents. Telematics Engineer and AI Software Developer at Orange: I design and build complete applications, from product requirements to production, with agents at the centre of the process. I have spent more than four years on Orange's online store, home to 11 brands.
 
-Currently Senior Frontend Developer at MasOrange, working on its eShop with Next.js, React and TypeScript. Previously Software Engineer at Capgemini on MasMovil and Yoigo projects. Degree in Telematics Engineering from the Universitat de València and the High Potential Technical Leader master's programme at EDEM.
+Before that, Senior Frontend Developer at MasOrange (now Orange) and Software Engineer at Capgemini, where I built the Next.js multi-brand platform for MasMovil's brands. Degree in Telematics Engineering from the Universitat de València and the High Potential Technical Booster master's programme at EDEM.
 
 [Website](https://www.ivanciudad.com) · [LinkedIn](https://www.linkedin.com/in/iv%C3%A1n-ciudad-espinar-2195191b2/)
 
@@ -11,17 +11,28 @@ Currently Senior Frontend Developer at MasOrange, working on its eShop with Next
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
+### How I build with agents
+
+I think through the product and the architecture first; the agents come in after that.
+
+1. **Requirements:** product, feasibility and strategy.
+2. **Architecture:** technologies, process and design.
+3. **Skills:** reusable instructions for each technology.
+4. **Plans:** Fable or Opus for the hard parts.
+5. **Implementation:** Sonnet builds; Haiku finishes the small things.
+
+I work with Claude, Gemini and GPT and pick the model by how hard each step is. Harnesses: Claude Code, OMP and OpenCode, with MCP, skills, subagents and Orca to run several agents in parallel.
+
 ### What I work with
 
-- **Frontend:** Next.js, React, TypeScript, Astro, Tailwind CSS.
-- **Performance and quality:** Core Web Vitals, SSR / ISR / SSG, technical SEO, accessibility.
-- **Backend:** Node.js, Java, Spring Boot, microservices.
-- **Cloud and delivery:** Google Cloud, Kubernetes, Docker, Nginx, Jenkins, ArgoCD.
-- **AI-assisted development:** Claude Code, Opencode, OMP, Orca, MCP and custom skills.
+- **Frontend:** TypeScript, React, Next.js, Angular, Astro, Tailwind CSS, microfrontends, Nx.
+- **Performance and quality:** Core Web Vitals, SSR / ISR / SSG / PPR, technical SEO, accessibility.
+- **Backend and data:** Node.js, Java, Spring Boot, microservices, MongoDB, Supabase, BigQuery.
+- **Cloud and infrastructure:** Google Cloud, Kubernetes, Docker, Nginx, Helm, Istio, ArgoCD.
 
 ### Selected projects
 
@@ -33,7 +44,7 @@ Currently Senior Frontend Developer at MasOrange, working on its eShop with Next
 
 ### Away from the keyboard
 
-Dungeons & Dragons campaigns, LEGO sets (Star Wars, mostly) and PCs built from parts.
+Dungeons & Dragons (rogue and sorcerer), World of Warcraft on the Horde side, Star Wars LEGO sets and PCs built from parts.
 
 ---
 
